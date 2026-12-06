@@ -136,6 +136,14 @@ const Footer = () => {
                 Partnerships
               </Link>
             </li>
+            <li>
+              <Link
+                className="text-zinc-500 hover:underline decoration-blue-500 decoration-2 underline-offset-4 text-sm"
+                href="/news"
+              >
+                News and Updates
+              </Link>
+            </li>
           </ul>
         </div>
         {/* Contact */}
