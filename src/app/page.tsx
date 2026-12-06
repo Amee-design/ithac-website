@@ -2,6 +2,7 @@ import React from "react";
 import { FadeIn } from "../components/animations/FadeIn";
 
 import Link from "next/link";
+import PartnershipBanner from "../components/partners/PartnershipBanner";
 
 export default function HomePage() {
   return (
@@ -59,6 +60,11 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+      </FadeIn>
+
+      {/* 1b. PARTNERSHIP ANNOUNCEMENT — ITHAC × DataCamp Donates */}
+      <FadeIn delay={0.15}>
+        <PartnershipBanner />
       </FadeIn>
 
       {/* 2. WHAT IS ITHAC SECTION */}

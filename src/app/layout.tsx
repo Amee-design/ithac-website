@@ -80,6 +80,7 @@ const satoshi = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.ithac.org"),
   title: "ITHAC | Empowering Africa's Digital Future",
   description:
     "Information Technologies Hub and Cynosure — cultivating innovation, creativity, and entrepreneurship in Africa.",

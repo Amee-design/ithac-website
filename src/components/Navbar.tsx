@@ -19,6 +19,7 @@ const Navbar = () => {
     { href: "/communities", label: "Community" },
     { href: "/collaboration", label: "Partnerships" },
     { href: "/portfolio", label: "Impact" },
+    { href: "/news", label: "News" },
     { href: "/contact", label: "Contact" },
   ];
 

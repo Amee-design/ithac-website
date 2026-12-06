@@ -1,6 +1,15 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import { FadeIn } from '../../components/animations/FadeIn';
 import Link from 'next/link';
+import OurPartners from '../../components/partners/OurPartners';
+
+export const metadata: Metadata = {
+  title: 'Partnerships and Our Partners | ITHAC',
+  description:
+    'Partner with ITHAC and meet our partners, including DataCamp Donates, our educational and digital skills development partner.',
+  alternates: { canonical: '/collaboration' },
+};
 
 export default function PartnershipsPage() {
   return (
@@ -29,6 +38,11 @@ export default function PartnershipsPage() {
             </div>
           </div>
         </section>
+      </FadeIn>
+
+      {/* 1b. OUR PARTNERS — institutional directory */}
+      <FadeIn delay={0.15}>
+        <OurPartners />
       </FadeIn>
 
       {/* 2. WHO SHOULD PARTNER */}
